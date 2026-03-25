@@ -1,0 +1,398 @@
+[
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 16,
+            "num_epochs": 50
+        },
+        "mae": 40102.46875,
+        "r2": -10.768167495727539,
+        "train_loss": 1998882048.0,
+        "time": 1.9421849250793457
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 16,
+            "num_epochs": 100
+        },
+        "mae": 40102.4375,
+        "r2": -10.768153190612793,
+        "train_loss": 1998879488.0,
+        "time": 0.12274694442749023
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 16,
+            "num_epochs": 150
+        },
+        "mae": 40102.41015625,
+        "r2": -10.76813793182373,
+        "train_loss": 1998876928.0,
+        "time": 0.09965825080871582
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 32,
+            "num_epochs": 50
+        },
+        "mae": 40102.46875,
+        "r2": -10.768166542053223,
+        "train_loss": 1998877312.0,
+        "time": 0.03304123878479004
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 32,
+            "num_epochs": 100
+        },
+        "mae": 40102.40625,
+        "r2": -10.768133163452148,
+        "train_loss": 1998871808.0,
+        "time": 0.06140589714050293
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 32,
+            "num_epochs": 150
+        },
+        "mae": 40102.34375,
+        "r2": -10.76810073852539,
+        "train_loss": 1998866688.0,
+        "time": 0.09347343444824219
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 64,
+            "num_epochs": 50
+        },
+        "mae": 40102.71484375,
+        "r2": -10.768326759338379,
+        "train_loss": 1998907136.0,
+        "time": 0.03426766395568848
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 64,
+            "num_epochs": 100
+        },
+        "mae": 40102.60546875,
+        "r2": -10.768266677856445,
+        "train_loss": 1998897536.0,
+        "time": 0.0658867359161377
+    },
+    {
+        "config": {
+            "learning_rate": 0.0001,
+            "hidden_size": 64,
+            "num_epochs": 150
+        },
+        "mae": 40102.4921875,
+        "r2": -10.768207550048828,
+        "train_loss": 1998888192.0,
+        "time": 0.1070401668548584
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 16,
+            "num_epochs": 50
+        },
+        "mae": 40102.20703125,
+        "r2": -10.768026351928711,
+        "train_loss": 1998859648.0,
+        "time": 0.03802633285522461
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 16,
+            "num_epochs": 100
+        },
+        "mae": 40101.8828125,
+        "r2": -10.767855644226074,
+        "train_loss": 1998832384.0,
+        "time": 0.0766305923461914
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 16,
+            "num_epochs": 150
+        },
+        "mae": 40101.4765625,
+        "r2": -10.767635345458984,
+        "train_loss": 1998796800.0,
+        "time": 0.09098458290100098
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 32,
+            "num_epochs": 50
+        },
+        "mae": 40101.9140625,
+        "r2": -10.767868995666504,
+        "train_loss": 1998830208.0,
+        "time": 0.0331881046295166
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 32,
+            "num_epochs": 100
+        },
+        "mae": 40101.21875,
+        "r2": -10.767487525939941,
+        "train_loss": 1998767104.0,
+        "time": 0.06140756607055664
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 32,
+            "num_epochs": 150
+        },
+        "mae": 40100.2890625,
+        "r2": -10.76696491241455,
+        "train_loss": 1998679808.0,
+        "time": 0.09523296356201172
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 64,
+            "num_epochs": 50
+        },
+        "mae": 40101.6953125,
+        "r2": -10.76777458190918,
+        "train_loss": 1998821120.0,
+        "time": 0.03625774383544922
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 64,
+            "num_epochs": 100
+        },
+        "mae": 40100.25,
+        "r2": -10.766995429992676,
+        "train_loss": 1998698240.0,
+        "time": 0.06441068649291992
+    },
+    {
+        "config": {
+            "learning_rate": 0.001,
+            "hidden_size": 64,
+            "num_epochs": 150
+        },
+        "mae": 40098.1328125,
+        "r2": -10.76584243774414,
+        "train_loss": 1998514560.0,
+        "time": 0.09127092361450195
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 16,
+            "num_epochs": 50
+        },
+        "mae": 40096.1015625,
+        "r2": -10.764776229858398,
+        "train_loss": 1998364288.0,
+        "time": 0.042012929916381836
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 16,
+            "num_epochs": 100
+        },
+        "mae": 40065.16796875,
+        "r2": -10.748218536376953,
+        "train_loss": 1995739520.0,
+        "time": 0.08324027061462402
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 16,
+            "num_epochs": 150
+        },
+        "mae": 39998.8828125,
+        "r2": -10.71174144744873,
+        "train_loss": 1989820800.0,
+        "time": 0.10558557510375977
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 32,
+            "num_epochs": 50
+        },
+        "mae": 40088.0234375,
+        "r2": -10.760104179382324,
+        "train_loss": 1997591808.0,
+        "time": 0.03349709510803223
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 32,
+            "num_epochs": 100
+        },
+        "mae": 40027.58984375,
+        "r2": -10.725988388061523,
+        "train_loss": 1991898752.0,
+        "time": 0.061083316802978516
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 32,
+            "num_epochs": 150
+        },
+        "mae": 39908.3359375,
+        "r2": -10.657071113586426,
+        "train_loss": 1979979776.0,
+        "time": 0.09327077865600586
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 64,
+            "num_epochs": 50
+        },
+        "mae": 40070.28125,
+        "r2": -10.750617980957031,
+        "train_loss": 1996192512.0,
+        "time": 0.03226280212402344
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 64,
+            "num_epochs": 100
+        },
+        "mae": 39934.53125,
+        "r2": -10.674637794494629,
+        "train_loss": 1983952256.0,
+        "time": 0.06547784805297852
+    },
+    {
+        "config": {
+            "learning_rate": 0.01,
+            "hidden_size": 64,
+            "num_epochs": 150
+        },
+        "mae": 39673.46875,
+        "r2": -10.525276184082031,
+        "train_loss": 1959083008.0,
+        "time": 0.10122132301330566
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 16,
+            "num_epochs": 50
+        },
+        "mae": 39327.33984375,
+        "r2": -10.349908828735352,
+        "train_loss": 1934297472.0,
+        "time": 0.030788660049438477
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 16,
+            "num_epochs": 100
+        },
+        "mae": 35912.8984375,
+        "r2": -8.518735885620117,
+        "train_loss": 1632362752.0,
+        "time": 0.05904746055603027
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 16,
+            "num_epochs": 150
+        },
+        "mae": 29761.48828125,
+        "r2": -5.610803604125977,
+        "train_loss": 1132037888.0,
+        "time": 0.09895968437194824
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 32,
+            "num_epochs": 50
+        },
+        "mae": 38561.02734375,
+        "r2": -9.918517112731934,
+        "train_loss": 1862180224.0,
+        "time": 0.044737815856933594
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 32,
+            "num_epochs": 100
+        },
+        "mae": 32047.41796875,
+        "r2": -6.636392116546631,
+        "train_loss": 1304104320.0,
+        "time": 0.0762166976928711
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 32,
+            "num_epochs": 150
+        },
+        "mae": 21291.681640625,
+        "r2": -2.5316786766052246,
+        "train_loss": 587054272.0,
+        "time": 0.09525442123413086
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 64,
+            "num_epochs": 50
+        },
+        "mae": 36868.47265625,
+        "r2": -9.05028247833252,
+        "train_loss": 1734111232.0,
+        "time": 0.03976798057556152
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 64,
+            "num_epochs": 100
+        },
+        "mae": 24133.01171875,
+        "r2": -3.5121569633483887,
+        "train_loss": 803165888.0,
+        "time": 0.08288407325744629
+    },
+    {
+        "config": {
+            "learning_rate": 0.1,
+            "hidden_size": 64,
+            "num_epochs": 150
+        },
+        "mae": 9076.5654296875,
+        "r2": 0.1483812928199768,
+        "train_loss": 131888768.0,
+        "time": 0.10301613807678223
+    }
+]
